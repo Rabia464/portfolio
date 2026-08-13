@@ -1,0 +1,182 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 23 61% 91%;
+    --foreground: 20 100% 16%;
+    --card: 23 61% 93%;
+    --card-foreground: 20 100% 16%;
+    --popover: 23 61% 93%;
+    --popover-foreground: 20 100% 16%;
+    --primary: 20 100% 26%;
+    --primary-foreground: 23 61% 91%;
+    --secondary: 23 45% 85%;
+    --secondary-foreground: 20 100% 16%;
+    --muted: 23 45% 85%;
+    --muted-foreground: 20 40% 30%;
+    --accent: 23 61% 85%;
+    --accent-foreground: 20 100% 26%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 20 50% 80%;
+    --input: 20 50% 80%;
+    --ring: 20 100% 26%;
+    --radius: 0.75rem;
+
+    /* Premium accent gradients */
+    --gradient-start: 20 100% 26%;
+    --gradient-mid: 25 80% 38%;
+    --gradient-end: 15 70% 30%;
+    --glow: 20 100% 26%;
+  }
+
+  .dark {
+    --background: 20 100% 12%;
+    --foreground: 23 61% 91%;
+    --card: 20 100% 10%;
+    --card-foreground: 23 61% 91%;
+    --popover: 20 100% 10%;
+    --popover-foreground: 23 61% 91%;
+    --primary: 23 61% 91%;
+    --primary-foreground: 20 100% 12%;
+    --secondary: 20 60% 18%;
+    --secondary-foreground: 23 61% 91%;
+    --muted: 20 60% 18%;
+    --muted-foreground: 23 30% 70%;
+    --accent: 20 60% 22%;
+    --accent-foreground: 23 61% 91%;
+    --destructive: 0 62% 50%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 20 50% 20%;
+    --input: 20 50% 20%;
+    --ring: 23 61% 91%;
+
+    --gradient-start: 23 61% 91%;
+    --gradient-mid: 20 80% 95%;
+    --gradient-end: 25 50% 88%;
+    --glow: 23 61% 91%;
+  }
+
+  .reading-mode {
+    --background: 45 30% 97%;
+    --foreground: 30 10% 15%;
+    --card: 45 25% 95%;
+    --muted: 45 20% 92%;
+    --muted-foreground: 30 8% 40%;
+    --border: 45 15% 88%;
+  }
+
+  .dark.reading-mode {
+    --background: 30 8% 8%;
+    --foreground: 45 20% 90%;
+    --card: 30 6% 12%;
+    --muted: 30 5% 16%;
+    --muted-foreground: 45 10% 60%;
+    --border: 30 5% 18%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  ::selection {
+    @apply bg-primary/20 text-foreground;
+  }
+}
+
+@layer components {
+  .gradient-text {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(
+      135deg,
+      hsl(var(--gradient-start)),
+      hsl(var(--gradient-mid)),
+      hsl(var(--gradient-end))
+    );
+    background-size: 200% 200%;
+    animation: gradient-shift 8s ease infinite;
+  }
+
+  .glass {
+    @apply border border-border/50 bg-background/60 backdrop-blur-xl;
+  }
+
+  .glass-card {
+    @apply rounded-2xl border border-border/40 bg-card/50 shadow-lg backdrop-blur-md;
+  }
+
+  .section-padding {
+    @apply px-4 py-24 sm:px-6 lg:px-8 lg:py-32;
+  }
+
+  .container-narrow {
+    @apply mx-auto max-w-6xl;
+  }
+
+  .hover-lift {
+    @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-xl;
+  }
+
+  .noise-overlay {
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+    opacity: 0.03;
+    pointer-events: none;
+  }
+
+  .grid-pattern {
+    background-image: linear-gradient(hsl(var(--border) / 0.5) 1px, transparent 1px),
+      linear-gradient(90deg, hsl(var(--border) / 0.5) 1px, transparent 1px);
+    background-size: 64px 64px;
+  }
+
+  .shimmer-bg {
+    background: linear-gradient(
+      90deg,
+      transparent 0%,
+      hsl(var(--primary) / 0.08) 50%,
+      transparent 100%
+    );
+    background-size: 200% 100%;
+    animation: shimmer 2s linear infinite;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .hide-cursor {
+    cursor: none;
+  }
+
+  @media (pointer: coarse) {
+    .hide-cursor {
+      cursor: auto;
+    }
+  }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
