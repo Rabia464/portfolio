@@ -9,6 +9,7 @@ import { MagneticButton } from "@/components/shared/MagneticButton";
 import { SocialIcons } from "@/components/shared/SocialIcons";
 import { TypingEffect } from "@/components/shared/TypingEffect";
 import { FloatingElements } from "@/components/effects/FloatingElements";
+import { GithubActivity } from "@/components/shared/GithubActivity";
 import { Badge } from "@/components/ui/badge";
 import { fadeInUp, staggerContainer } from "@/lib/animations";
 
@@ -94,6 +95,10 @@ export function Hero() {
 
             </div>
           </motion.div>
+        </motion.div>
+
+        <motion.div variants={fadeInUp} className="mt-20 flex justify-center lg:mt-32">
+          <GithubActivity />
         </motion.div>
       </div>
     </section>
