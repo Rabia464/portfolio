@@ -2,92 +2,88 @@ import type { Project } from "@/types";
 
 export const projects: Project[] = [
   {
-    id: "neural-vision",
-    title: "NeuralVision",
+    id: "classify-gradeai",
+    title: "Classify (GradeAI)",
     description:
-      "Real-time computer vision pipeline for industrial quality inspection with 99.2% accuracy.",
+      "Explainable, rubric-aware multimodal deep learning system for assisted academic grading.",
     longDescription:
-      "NeuralVision is a production-grade computer vision system deployed across 12 manufacturing facilities. It combines custom YOLOv8 fine-tuning with edge deployment on NVIDIA Jetson devices, processing 2M+ frames daily with sub-50ms latency.",
-    image: "https://images.unsplash.com/photo-1555949963-aa79dcee981c?w=800&h=500&fit=crop",
-    tags: ["Computer Vision", "Edge AI", "Production"],
-    techStack: ["Python", "PyTorch", "OpenCV", "Docker", "TensorRT"],
-    github: "https://github.com",
-    live: "https://example.com",
+      "An end-to-end local academic grading system that drafts rubrics, groups handwritten or typed student scripts, and marks answers criterion-by-criterion with quoted evidence and risk flags. Combines a local vision-language model (qwen3-vl:8b-instruct via Ollama) with a trained multimodal scoring model as an independent second opinion, plus FastAPI, React/TypeScript, and Excel/PDF export.",
+    image: "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=800&h=500&fit=crop",
+    tags: ["Multimodal AI", "Deep Learning", "EdTech"],
+    techStack: ["Python", "PyTorch", "FastAPI", "React", "TypeScript", "Ollama"],
+    github: "https://github.com/Hassan-Raza-Shaikh/Assignment-Grader-and-Evaluator",
     featured: true,
-    year: 2025,
+    year: 2026,
   },
   {
-    id: "lexis-nlp",
-    title: "Lexis",
+    id: "fixora",
+    title: "Fixora",
     description:
-      "Multilingual legal document analysis platform powered by fine-tuned transformer models.",
+      "Full-stack, AI-assisted hostel maintenance and complaint management platform for campus communities.",
     longDescription:
-      "Lexis processes legal contracts in 14 languages, extracting clauses, obligations, and risk factors. Built with a RAG architecture over 500K annotated documents, achieving state-of-the-art F1 scores on LegalBench benchmarks.",
-    image: "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=800&h=500&fit=crop",
-    tags: ["NLP", "Legal Tech", "RAG"],
-    techStack: ["Python", "Transformers", "LangChain", "FastAPI", "PostgreSQL"],
-    github: "https://github.com",
-    live: "https://example.com",
+      "Fixora streamlines hostel ticket creation, automated category and priority triage, supervisor review and overrides, maintenance queue workflows, in-app notifications, and chronological audit trails. Built with Next.js 16, React 19, TypeScript, Zustand, Cloud Firestore, and a reference FastAPI + SQLAlchemy backend.",
+    image: "https://images.unsplash.com/photo-1555854877-bab0e564b8d5?w=800&h=500&fit=crop",
+    tags: ["Full-Stack", "AI Triage", "Next.js"],
+    techStack: ["Next.js", "React", "TypeScript", "Firestore", "Zustand", "FastAPI"],
+    github: "https://github.com/Rabia464/Fixora",
+    live: "https://fixora-portal.vercel.app",
     featured: true,
-    year: 2025,
+    year: 2026,
   },
   {
-    id: "atlas-dashboard",
-    title: "Atlas Dashboard",
+    id: "cultural-heritage-kg",
+    title: "Global Cultural Heritage Knowledge Graph",
     description:
-      "Premium analytics dashboard for ML experiment tracking with real-time metrics visualization.",
+      "Semantic knowledge graph and OWL ontology modeling global cultural heritage datasets in RDF.",
     longDescription:
-      "Atlas provides researchers and ML engineers a unified view of experiments, model versions, and deployment metrics. Features custom D3 visualizations, webhook integrations, and team collaboration tools.",
+      "Constructs a structured knowledge graph from the SCALE cultural heritage dataset (cuisine, landmarks, clothing, historical events, festivals, and sports). Includes Python data-cleaning and CSV-to-RDF conversion pipelines, an OWL TBox ontology modeled in Protégé, Turtle RDF triples, and GraphDB visualization.",
+    image: "https://images.unsplash.com/photo-1564399580075-5dfe19c205f3?w=800&h=500&fit=crop",
+    tags: ["Knowledge Graph", "Semantic Web", "Ontology"],
+    techStack: ["Python", "OWL", "RDF", "GraphDB", "Protégé"],
+    github: "https://github.com/Rabia464/Global-Cultural-Heritage-Knowledge-Graph",
+    featured: true,
+    year: 2026,
+  },
+  {
+    id: "aiaas-cpu-gpu-scheduler",
+    title: "AIaaS CPU-GPU Task Scheduler (Scheduler Lab)",
+    description:
+      "RL-based and heuristic CPU-GPU task scheduling simulator for AI-as-a-Service clusters, reproducing and improving on IEEE TNSM 2025.",
+    longDescription:
+      "CS311 Operating Systems group project evaluating CPU-GPU scheduling across preprocessing, training, and inference workloads on an 84-GPU, 128-CPU cluster using real timings from 17 neural networks (Tesla T4 & Xeon CPU). Rebuilt the UXP-RL scheduler from Lin et al. (IEEE TNSM 2025), improved it with Double DQN, Huber loss, and a freeze-preventing safety rule (cutting mean turnaround from 7,750 s to 1,529 s), and proposed the TYPE+SJF heuristic (1,493 s, ~5x faster than FCFS). Built across Python, an interactive browser simulator (Scheduler Lab), Pygame, and CloudSim Plus.",
+    image: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&h=500&fit=crop",
+    tags: ["Reinforcement Learning", "Operating Systems", "Simulation"],
+    techStack: ["Python", "PyTorch", "Double DQN", "CloudSim Plus", "Pygame", "HTML/JS"],
+    featured: true,
+    year: 2026,
+  },
+  {
+    id: "gitvision",
+    title: "GitVision",
+    description:
+      "Full-stack GitHub analytics, repository snapshot, and developer activity tracking platform.",
+    longDescription:
+      "GitVision provides repository analytics, contributor insights, language breakdowns, activity logs, snapshots, comments, and backup management. Built with a Flask + PostgreSQL + Firebase Admin backend and a React + Vite frontend.",
+    image: "https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?w=800&h=500&fit=crop",
+    tags: ["Developer Tools", "Analytics", "Full-Stack"],
+    techStack: ["Python", "Flask", "PostgreSQL", "Firebase", "React", "Vite"],
+    github: "https://github.com/Rabia464/GitVision",
+    featured: false,
+    year: 2026,
+  },
+  {
+    id: "machine-learning",
+    title: "Machine Learning",
+    description:
+      "Collection of supervised and unsupervised machine learning experiments and notebooks in Python.",
+    longDescription:
+      "Hands-on machine learning implementations covering k-Nearest Neighbors (KNN), linear and logistic regression with scikit-learn, and exploratory data analysis across real-world datasets including heart disease, iris, fire risk, FIFA, and suicide rate data.",
     image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=500&fit=crop",
-    tags: ["Dashboard", "ML Ops", "Analytics"],
-    techStack: ["Next.js", "TypeScript", "D3.js", "Prisma", "Redis"],
-    github: "https://github.com",
-    live: "https://example.com",
-    featured: true,
-    year: 2024,
-  },
-  {
-    id: "synapse-chat",
-    title: "Synapse",
-    description:
-      "Context-aware AI assistant with persistent memory and tool-use capabilities.",
-    longDescription:
-      "Synapse is a conversational AI platform that maintains long-term user context across sessions. Implements a novel memory retrieval system combining vector search with structured knowledge graphs.",
-    image: "https://images.unsplash.com/photo-1677446854510-0357a6422c38?w=800&h=500&fit=crop",
-    tags: ["AI Assistant", "LLM", "Memory"],
-    techStack: ["Python", "OpenAI", "Pinecone", "React", "WebSocket"],
-    github: "https://github.com",
+    tags: ["Machine Learning", "Data Science", "Notebooks"],
+    techStack: ["Python", "Jupyter Notebook", "scikit-learn", "Pandas"],
+    github: "https://github.com/Rabia464/Machine-Learning",
     featured: false,
-    year: 2024,
-  },
-  {
-    id: "pixel-forge",
-    title: "PixelForge",
-    description:
-      "Generative design tool for creating brand assets using diffusion models.",
-    longDescription:
-      "PixelForge enables designers to generate on-brand visual assets through fine-tuned Stable Diffusion models. Includes style transfer, batch generation, and Figma plugin integration.",
-    image: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=800&h=500&fit=crop",
-    tags: ["Generative AI", "Design", "Creative"],
-    techStack: ["Python", "Diffusers", "React", "Figma API"],
-    github: "https://github.com",
-    live: "https://example.com",
-    featured: false,
-    year: 2024,
-  },
-  {
-    id: "quantum-sim",
-    title: "QuantumSim",
-    description:
-      "Interactive quantum circuit simulator with GPU-accelerated state vector computation.",
-    longDescription:
-      "Educational quantum computing platform supporting up to 20 qubits with real-time visualization. Used by 3 universities in their quantum computing curricula.",
-    image: "https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=800&h=500&fit=crop",
-    tags: ["Quantum", "Simulation", "Education"],
-    techStack: ["C++", "CUDA", "WebAssembly", "Three.js"],
-    github: "https://github.com",
-    featured: false,
-    year: 2023,
+    year: 2026,
   },
 ];
 
