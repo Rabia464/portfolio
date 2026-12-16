@@ -3,29 +3,29 @@ import type { Research } from "@/types";
 export const research: Research[] = [
   {
     id: "res-1",
-    title: "Efficient Sparse Attention Mechanisms",
-    institution: "Stanford AI Lab",
-    period: "2022 — 2024",
+    title: "Explainable Multimodal Deep Learning for Automated Grading",
+    institution: "GIKI — Classify (GradeAI)",
+    period: "2026 — Present",
     description:
-      "Developed novel sparse attention patterns that reduce transformer compute by 4× while maintaining 98% of full attention performance on long-context tasks.",
-    focus: ["Transformers", "Efficiency", "Long Context"],
+      "Investigating rubric-aware, criterion-by-criterion evaluation of handwritten and typed student scripts by pairing local vision-language models (qwen3-vl:8b-instruct) with an independent multimodal scoring model, quoted evidence, and uncertainty risk flags.",
+    focus: ["Multimodal AI", "Vision-Language Models", "Explainability"],
   },
   {
     id: "res-2",
-    title: "Multimodal Foundation Model Evaluation",
-    institution: "Anthropic",
-    period: "2024 — Present",
+    title: "RL & Heuristic CPU-GPU Scheduling for AI-as-a-Service Clusters",
+    institution: "GIKI — Operating Systems Research Project",
+    period: "2026",
     description:
-      "Designing comprehensive evaluation suites for vision-language models, focusing on robustness, fairness, and real-world deployment scenarios.",
-    focus: ["Multimodal AI", "Evaluation", "Safety"],
+      "Reproduced and improved UXP-RL (Lin et al., IEEE TNSM 2025) across 84-GPU, 128-CPU cluster workloads using Double DQN, Huber loss, and a freeze-preventing safety rule, reducing mean turnaround from 7,750 s to 1,529 s alongside a TYPE+SJF heuristic (1,493 s).",
+    focus: ["Reinforcement Learning", "Double DQN", "Systems & Scheduling"],
   },
   {
     id: "res-3",
-    title: "Self-Supervised Visual Representation Learning",
-    institution: "BAIR Lab, UC Berkeley",
-    period: "2019 — 2020",
+    title: "Semantic Knowledge Graphs & OWL Ontologies",
+    institution: "GIKI — Global Cultural Heritage KG",
+    period: "2026",
     description:
-      "Explored contrastive learning methods for learning transferable visual features without labeled data, achieving competitive ImageNet linear probe results.",
-    focus: ["Self-Supervision", "Computer Vision", "Contrastive Learning"],
+      "Designed an OWL TBox ontology and Python CSV-to-RDF conversion pipeline modeling global cultural heritage entities (cuisine, landmarks, festivals, and historical events) in Turtle RDF triples and GraphDB.",
+    focus: ["Knowledge Graphs", "OWL / RDF", "Semantic Web"],
   },
 ];
