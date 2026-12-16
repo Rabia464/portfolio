@@ -13,7 +13,7 @@ export const socials: SocialLink[] = [
   },
   {
     name: "Email",
-    url: "mailto:rabiaashraf464@gmail.com",
+    url: "mailto:rabiaashraf464@icloud.com",
     icon: "email",
   },
 ];

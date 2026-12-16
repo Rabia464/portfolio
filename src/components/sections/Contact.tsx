@@ -31,10 +31,13 @@ export function Contact() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    // In production, connect to your email service (Resend, Formspree, etc.)
-    const mailto = `mailto:${profile.email}?subject=Portfolio Contact from ${formState.name}&body=${encodeURIComponent(formState.message)}`;
-    window.location.href = mailto;
+    const subject = encodeURIComponent(`Portfolio Contact from ${formState.name}`);
+    const body = encodeURIComponent(
+      `From: ${formState.name} (${formState.email})\n\n${formState.message}`
+    );
+    window.location.href = `mailto:${profile.email}?subject=${subject}&body=${body}`;
     setSubmitted(true);
+    setTimeout(() => setSubmitted(false), 3000);
   };
 
   return (

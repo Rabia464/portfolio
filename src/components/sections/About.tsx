@@ -22,14 +22,14 @@ export function About() {
             <div className="space-y-6 text-lg leading-relaxed text-muted-foreground">
               <p>{profile.bio}</p>
               <p>
-                My work spans the full ML lifecycle — from novel architecture research
-                to deploying models that serve millions of users. I believe the best
-                AI systems are invisible: they just work, beautifully.
+                My work spans deep learning, computer vision, RAG, and full-stack
+                product engineering — from multimodal grading systems and semantic
+                knowledge graphs to AI-assisted campus platforms.
               </p>
               <p>
-                When I&apos;m not training models or shipping code, you&apos;ll find me
-                mentoring students, contributing to open source, or exploring the
-                intersection of generative AI and creative tools.
+                Outside of coursework and building projects, I serve as a Core Team
+                Member at AWS, an Agentic AI Ambassador at Mindhyve.ai, and Society
+                Head of the AIAA GIKI Chapter.
               </p>
             </div>
           </Reveal>
@@ -56,10 +56,10 @@ export function About() {
               <div className="border-t border-border pt-6">
                 <div className="grid grid-cols-2 gap-6">
                   {[
-                    { label: "Years Experience", value: "5+" },
-                    { label: "Projects Shipped", value: "20+" },
-                    { label: "Publications", value: "12" },
-                    { label: "Open Source", value: "50+" },
+                    { label: "Degree", value: "BS AI" },
+                    { label: "Projects Built", value: "6+" },
+                    { label: "Certifications", value: "4" },
+                    { label: "Leadership Roles", value: "3" },
                   ].map((stat) => (
                     <div key={stat.label}>
                       <p className="font-display text-2xl font-bold">{stat.value}</p>

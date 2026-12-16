@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { ArrowRight, Download, Sparkles } from "lucide-react";
+import { ArrowRight, Download } from "lucide-react";
 import { profile } from "@/data/profile";
 import { socials } from "@/data/socials";
 import { MagneticButton } from "@/components/shared/MagneticButton";
@@ -10,7 +10,6 @@ import { SocialIcons } from "@/components/shared/SocialIcons";
 import { TypingEffect } from "@/components/shared/TypingEffect";
 import { FloatingElements } from "@/components/effects/FloatingElements";
 import { GithubActivity } from "@/components/shared/GithubActivity";
-import { Badge } from "@/components/ui/badge";
 import { fadeInUp, staggerContainer } from "@/lib/animations";
 
 const typingWords = [
@@ -61,7 +60,7 @@ export function Hero() {
             </motion.p>
 
             <motion.div variants={fadeInUp} className="mt-8 flex flex-wrap gap-4">
-              <MagneticButton variant="gradient" size="lg" href="#projects">
+              <MagneticButton variant="gradient" size="lg" href="/projects">
                 View Projects
                 <ArrowRight className="h-4 w-4" />
               </MagneticButton>

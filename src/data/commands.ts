@@ -41,7 +41,7 @@ export const commandItems: CommandItem[] = [
   {
     id: "github",
     label: "View GitHub Profile",
-    href: "https://github.com",
+    href: "https://github.com/Rabia464",
     keywords: ["code", "repos"],
     group: "Social",
   },
